@@ -132,3 +132,12 @@ vim: yes, I use it
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff99,100:0d1117&height=100&section=footer" />
 
 </div>
+
+
+---
+
+## 📚 Full Project Documentation
+
+A complete **5-page engineering deep-dive** for this repo — overview & purpose, technology stack & architecture, feature-by-feature breakdown, code internals & systems design, and development timeline & resume highlights — is available in [`DOCUMENTATION.md`](DOCUMENTATION.md).
+
+*Part of the complete coding-history dossier generated on 2026-10-18.*
