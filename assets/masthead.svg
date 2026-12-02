@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Akshaj Tyagi</title>
+  <desc id="desc">Masthead for Akshaj Tyagi, a developer in India working on web applications, desktop software, and Linux tools.</desc>
+
+  <rect width="1200" height="340" fill="#0b0b0b"/>
+  <rect x="0.5" y="0.5" width="1199" height="339" fill="none" stroke="#292929"/>
+
+  <text x="56" y="46" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" letter-spacing="3.2" fill="#929292">AKSHAJ TYAGI</text>
+  <text x="1144" y="46" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" letter-spacing="3.2" fill="#929292">INDIA / UTC+05:30</text>
+  <line x1="56" y1="66" x2="1144" y2="66" stroke="#292929" stroke-width="1"/>
+
+  <text x="52" y="178" font-family="Georgia, 'Times New Roman', serif" font-size="94" letter-spacing="-1" fill="#f5f5f5">Akshaj Tyagi</text>
+  <text x="56" y="224" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="23" fill="#929292">Web applications, desktop software, and Linux tools.</text>
+
+  <line x1="860" y1="156" x2="1008" y2="156" stroke="#292929" stroke-width="1"/>
+  <circle cx="860" cy="156" r="2" fill="#c5c5c5"/>
+  <rect x="1008" y="88" width="136" height="136" fill="#111111" stroke="#292929" stroke-width="1"/>
+  <text x="1076" y="173" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="48" letter-spacing="2" fill="#c5c5c5">AT</text>
+
+  <line x1="56" y1="280" x2="1144" y2="280" stroke="#292929" stroke-width="1"/>
+  <text x="56" y="311" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" letter-spacing="2.6" fill="#929292">GITHUB.COM/AKSHAJYK</text>
+  <text x="1144" y="311" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" letter-spacing="2.6" fill="#929292">PORTFOLIO / 2026</text>
+</svg>
