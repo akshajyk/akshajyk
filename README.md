@@ -7,45 +7,53 @@
 
 ## 01 — About
 
-I'm a developer based in India. I work on web applications, desktop software, Linux tools, and experimental projects.
+I'm a developer based in India building web applications, desktop software, and low-level Linux tools.
 
-I like software that is quiet, fast, and predictable — the kind you set up once and forget about. Most of my work sits between the interface and the system underneath it: front ends, backend services, desktop apps, and the Linux environment that runs them.
+I care about software that feels quiet, fast, and predictable—the kind you configure once and rely on daily. Most of my work sits right where user interfaces meet the underlying OS: Wayland compositors, hardware protocols, local AI agents, and full-stack web services.
 
-I'm part of **Arct Development**, a small open-source team building and maintaining projects in public.
+I'm also part of **Arct Development**, a small open-source collective building and maintaining developer tooling in public.
+
+---
 
 ## 02 — Selected Work
 
-A few projects that represent how I work.
-
-| Project | About | Source |
+| Project | Architecture & Focus | Source |
 | :--- | :--- | :---: |
-| **Cyrox** | Self-hosted desktop agent for Linux — desktop control, shell commands, and live system monitoring. | <a href="https://github.com/akshajyk/cyrox" title="Open Cyrox on GitHub"><img src="assets/arrow.svg" width="20" height="20" align="middle" alt="Open Cyrox on GitHub"></a> |
-| **Ultrex** | Customized Hyprland desktop with Quickshell, an AI sidebar, and Material You theming. | <a href="https://github.com/akshajyk/ultrex" title="Open Ultrex on GitHub"><img src="assets/arrow.svg" width="20" height="20" align="middle" alt="Open Ultrex on GitHub"></a> |
-| **PhoneBridge** | Turns an Android phone into a USB webcam and microphone for Linux. | <a href="https://github.com/akshajyk/PhoneBridge" title="Open PhoneBridge on GitHub"><img src="assets/arrow.svg" width="20" height="20" align="middle" alt="Open PhoneBridge on GitHub"></a> |
-| **Nova** | Desktop coding agent built on OpenCode. | <a href="https://github.com/akshajyk/nova" title="Open Nova on GitHub"><img src="assets/arrow.svg" width="20" height="20" align="middle" alt="Open Nova on GitHub"></a> |
-| **Sentinel** | Discord security and management bot — anti-raid, moderation, and audit logging. | <a href="https://github.com/akshajyk/Sentinel" title="Open Sentinel on GitHub"><img src="assets/arrow.svg" width="20" height="20" align="middle" alt="Open Sentinel on GitHub"></a> |
-| **ApeX AI CLI** | Fast command-line assistant powered by Groq. | <a href="https://github.com/akshajyk/ApeX-Ai-Cli" title="Open ApeX AI CLI on GitHub"><img src="assets/arrow.svg" width="20" height="20" align="middle" alt="Open ApeX AI CLI on GitHub"></a> |
+| **Cyrox** | Self-hosted Linux desktop agent with Hyprland/Wayland window control, system watchdog, and self-modifying source capabilities (`Node.js`, `Electron`). | <a href="https://github.com/akshajyk/cyrox" title="Open Cyrox on GitHub"><img src="assets/arrow.svg" width="20" height="20" align="middle" alt="Open Cyrox on GitHub"></a> |
+| **PhoneBridge** | Streams Android camera and mic over USB AOA into native Linux `v4l2loopback` and `PipeWire` virtual devices (`C++`, `Kotlin`, `FFmpeg`, `GTK4`). | <a href="https://github.com/akshajyk/PhoneBridge" title="Open PhoneBridge on GitHub"><img src="assets/arrow.svg" width="20" height="20" align="middle" alt="Open PhoneBridge on GitHub"></a> |
+| **Ultrex** | Full Arch + Hyprland desktop environment powered by `Quickshell`, Material You dynamic theming, and an integrated multi-model AI sidebar. | <a href="https://github.com/akshajyk/ultrex" title="Open Ultrex on GitHub"><img src="assets/arrow.svg" width="20" height="20" align="middle" alt="Open Ultrex on GitHub"></a> |
+| **Nova** | Open-source AI coding agent and cross-platform desktop client forked from OpenCode with dedicated `build` and `plan` execution modes. | <a href="https://github.com/akshajyk/nova" title="Open Nova on GitHub"><img src="assets/arrow.svg" width="20" height="20" align="middle" alt="Open Nova on GitHub"></a> |
+| **Sentinel** | Modular Discord security and moderation bot featuring anti-raid/anti-nuke protection and granular event audit logging (`Node.js`, `MongoDB`). | <a href="https://github.com/akshajyk/Sentinel" title="Open Sentinel on GitHub"><img src="assets/arrow.svg" width="20" height="20" align="middle" alt="Open Sentinel on GitHub"></a> |
+| **ApeX AI CLI** | Lightweight terminal AI assistant engineered for sub-300ms code generation and Q&A via Groq (`Python`). | <a href="https://github.com/akshajyk/ApeX-Ai-Cli" title="Open ApeX AI CLI on GitHub"><img src="assets/arrow.svg" width="20" height="20" align="middle" alt="Open ApeX AI CLI on GitHub"></a> |
 
-Also built: **ResQ** (disaster response), **Mimi** (Discord music), and **Vyrix** (developer services). Those projects are not public.
+<sub>Private builds: **ResQ** (disaster response) · **Mimi** (Discord audio) · **Vyrix** (developer infrastructure)</sub>
+
+---
 
 ## 03 — Technologies
 
-**Languages** — TypeScript, JavaScript, Python, C++, Kotlin, QML<br>
-**Web & desktop** — React, Next.js, Node.js, Tailwind CSS<br>
-**Systems** — Arch Linux, Hyprland, Quickshell, PipeWire, V4L2<br>
-**Data & infrastructure** — PostgreSQL, MongoDB, Supabase, Docker, Cloudflare
+| Domain | Stack & Tooling |
+| :--- | :--- |
+| **Languages** | `TypeScript` · `JavaScript` · `Python` · `C++` · `Kotlin` · `QML` · `Bash` |
+| **Web & Desktop** | `React` · `Next.js` · `Node.js` · `Electron` · `GTK4` · `Tailwind CSS` |
+| **Systems & Media** | `Arch Linux` · `Hyprland` · `Quickshell` · `PipeWire` · `V4L2` · `FFmpeg` · `USB AOA` |
+| **Data & Infra** | `PostgreSQL` · `MongoDB` · `SQLite` · `Supabase` · `Docker` · `Cloudflare` |
+
+---
 
 ## 04 — Currently
 
-**Building** — Cyrox, Ultrex, Nova, and projects with Arct Development.<br>
-**Exploring** — Local-first desktop tooling, device integration, and small developer utilities.
+* **Building** — Local-first AI workflows in **Cyrox** & **Nova**, alongside desktop tooling at **Arct Development**.
+* **Exploring** — Hardware-level Linux device bridging, Wayland shell scripting, and low-latency inference pipelines.
+
+---
 
 ## 05 — Links
 
-**Website** — akshajtyagi.cv&nbsp;<a href="https://akshajtyagi.cv" title="Open akshajtyagi.cv"><img src="assets/arrow.svg" width="20" height="20" align="middle" alt="Open akshajtyagi.cv"></a><br>
-**GitHub** — @<wbr>akshajyk&nbsp;<a href="https://github.com/akshajyk" title="Open @akshajyk on GitHub"><img src="assets/arrow.svg" width="20" height="20" align="middle" alt="Open @akshajyk on GitHub"></a><br>
-**Email** — contact@<wbr>akshajtyagi.cv&nbsp;<a href="mailto:contact@akshajtyagi.cv" title="Email contact@akshajtyagi.cv"><img src="assets/arrow.svg" width="20" height="20" align="middle" alt="Email contact@akshajtyagi.cv"></a><br>
-**Arct Development** — GitHub&nbsp;<a href="https://github.com/Arct-Development" title="Open Arct Development on GitHub"><img src="assets/arrow.svg" width="20" height="20" align="middle" alt="Open Arct Development on GitHub"></a> · Website&nbsp;<a href="https://arctdevelopments.pages.dev/" title="Open the Arct Development website"><img src="assets/arrow.svg" width="20" height="20" align="middle" alt="Open the Arct Development website"></a>
+* **Portfolio** — [akshajtyagi.cv](https://akshajtyagi.cv)
+* **GitHub** — [@akshajyk](https://github.com/akshajyk)
+* **Email** — [contact@akshajtyagi.cv](mailto:contact@akshajtyagi.cv)
+* **Collective** — [Arct Development](https://github.com/Arct-Development) · [arctdevelopments.pages.dev](https://arctdevelopments.pages.dev/)
 
 <br>
 
