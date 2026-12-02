@@ -1,16 +1,16 @@
-<div align="center">
+ <div align="center">
 
 <a href="https://github.com/Alivelyyy">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:00ff99&height=220&section=header&text=Alivelyyy&fontColor=00ff99&fontSize=48&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:00ff99&height=200&section=header&text=AKSHAJ%20TYAGI&fontSize=42&fontColor=00ff99&fontAlignY=38&desc=Developer%20%7C%20Builder%20%7C%20Linux%20Enthusiast&descSize=15&descColor=aaaaaa&descAlignY=58" width="100%" />
 </a>
 
-# ⚡ A L I V E
+# Akshaj Tyagi
 
-### Full Stack Developer · System Architect · AI Builder
+**Developer from India. Building things that solve real problems.**
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=20&duration=3000&pause=700&color=00FF99&center=true&vCenter=true&multiline=true&repeat=true&width=800&lines=Building+real+products;Shipping+systems+that+scale;Full+Stack+Everything;Always+in+dev+mode" />
-
-<img src="https://komarev.com/ghpvc/?username=alivelyyy&style=for-the-badge&color=00ff99" />
+[![GitHub](https://img.shields.io/badge/GitHub-Alivelyyy-0d1117?style=flat-square&logo=github)](https://github.com/Alivelyyy)
+[![Website](https://img.shields.io/badge/Website-ofcalive.com-0d1117?style=flat-square&logo=googlechrome)](https://ofcalive.com)
+[![Instagram](https://img.shields.io/badge/Instagram-crudealive-0d1117?style=flat-square&logo=instagram)](https://instagram.com/crudealive)
 
 </div>
 
@@ -18,145 +18,115 @@
 
 ## About
 
-```yaml
-name: Alive
-from: India
-role: Full Stack Developer & System Architect
-org: Founder @ ApeX Development → apex-dev.org
-focus:
-  - Full-stack web apps (Next.js · React · Node · PostgreSQL · Supabase)
-  - AI products & agents (Groq · OpenAI-compatible · desktop agents)
-  - Discord bot ecosystems (music · moderation · tooling)
-  - Linux systems & desktop engineering (C++ · QML · Hyprland)
-currently: shipping AI products and the mimi-v2 rewrite
-status: building & shipping daily — 39 repos in 19 months
-os: Arch Linux + Hyprland (btw)
-vim: yes, I use it
-```
+I'm Akshaj, a developer from India who enjoys turning ideas into working software.
+
+I work across web development, desktop applications, automation, bots, and Linux environments. I like understanding how things work, experimenting with different technologies, and building my own solutions.
+
+I also run **ApeX Development**, where I work on products and software projects.
+
+- Building applications and developer tools
+- Working with Linux and open-source software
+- Exploring system design and application architecture
+- Always experimenting with new ideas
+
+## What I'm working on
+
+- Developing applications under ApeX Development.
+- Building desktop tools and Linux utilities.
+- Working on web platforms and backend systems.
+- Exploring better ways to build and maintain software.
+
+## Selected Projects
+
+| Project | Description |
+|:--|:--|
+| [Cyrox](https://github.com/Alivelyyy/cyrox) | Desktop agent for Linux |
+| [Ultrex](https://github.com/Alivelyyy/ultrex) | Hyprland and Quickshell desktop setup |
+| [PhoneBridge](https://github.com/Alivelyyy/PhoneBridge) | Connect Android devices with Linux |
+| [Nova](https://github.com/Alivelyyy/nova) | Desktop development assistant |
+| [ApeX AI CLI](https://github.com/Alivelyyy/ApeX-Ai-Cli) | Command-line assistant |
+| [Sentinel](https://github.com/Alivelyyy/Sentinel) | Discord security and management bot |
+
+## Other Projects
+
+Some larger projects and products I've worked on:
+
+- **Apex GPT** — AI assistant with tools, streaming, and research features.
+- **ResQ** — Disaster-response and volunteer coordination platform.
+- **Mimi** — Discord music bot ecosystem.
+- **ApeX Development** — Agency website and client management platform.
+- **Vyrix** — File storage and developer-focused services.
+- **Vyrixe** — E-commerce platform.
+
+## Technologies
+
+**Languages**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=3178C6)
+![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=3776AB)
+![C++](https://img.shields.io/badge/C++-0d1117?style=flat-square&logo=cplusplus&logoColor=00599C)
+![Kotlin](https://img.shields.io/badge/Kotlin-0d1117?style=flat-square&logo=kotlin&logoColor=7F52FF)
+![Lua](https://img.shields.io/badge/Lua-0d1117?style=flat-square&logo=lua&logoColor=2C2D72)
+
+**Frontend & Backend**
+
+![React](https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react)
+![Next.js](https://img.shields.io/badge/Next.js-0d1117?style=flat-square&logo=nextdotjs)
+![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=flat-square&logo=nodedotjs)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-0d1117?style=flat-square&logo=tailwindcss)
+![Electron](https://img.shields.io/badge/Electron-0d1117?style=flat-square&logo=electron)
+![Discord.js](https://img.shields.io/badge/Discord.js-0d1117?style=flat-square&logo=discord)
+
+**Databases & Infrastructure**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&logo=postgresql)
+![MongoDB](https://img.shields.io/badge/MongoDB-0d1117?style=flat-square&logo=mongodb)
+![Supabase](https://img.shields.io/badge/Supabase-0d1117?style=flat-square&logo=supabase)
+![Docker](https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-0d1117?style=flat-square&logo=cloudflare)
+![Git](https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git)
+
+**Environment**
+
+![Arch Linux](https://img.shields.io/badge/Arch_Linux-0d1117?style=flat-square&logo=archlinux)
+![Hyprland](https://img.shields.io/badge/Hyprland-0d1117?style=flat-square&logo=hyprland)
+![Linux](https://img.shields.io/badge/Linux-0d1117?style=flat-square&logo=linux)
+![Zsh](https://img.shields.io/badge/Zsh-0d1117?style=flat-square&logo=gnubash)
 
 ---
 
-## Featured Projects
+## GitHub Activity
 
 <div align="center">
 
-<a href="https://github.com/Alivelyyy/cyrox">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Alivelyyy&repo=cyrox&theme=tokyonight&hide_border=true" />
-</a>
-<a href="https://github.com/Alivelyyy/ultrex">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Alivelyyy&repo=ultrex&theme=tokyonight&hide_border=true" />
-</a>
-<a href="https://github.com/Alivelyyy/PhoneBridge">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Alivelyyy&repo=PhoneBridge&theme=tokyonight&hide_border=true" />
-</a>
-<a href="https://github.com/Alivelyyy/nova">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Alivelyyy&repo=nova&theme=tokyonight&hide_border=true" />
-</a>
-<a href="https://github.com/Alivelyyy/ApeX-Ai-Cli">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Alivelyyy&repo=ApeX-Ai-Cli&theme=tokyonight&hide_border=true" />
-</a>
-<a href="https://github.com/Alivelyyy/Sentinel">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Alivelyyy&repo=Sentinel&theme=tokyonight&hide_border=true" />
-</a>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Alivelyyy&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00ff99&icon_color=00ff99&text_color=c9d1d9&count_private=true" />
 
-</div>
+<img width="49%" src="https://streak-stats.demolab.com?user=Alivelyyy&hide_border=true&background=0d1117&ring=00ff99&fire=00ff99&currStreakLabel=00ff99&sideLabels=c9d1d9&dates=888888" />
 
-> cyrox — AI Desktop Agent for Linux · ultrex — Hyprland + Quickshell rice with an AI assistant · PhoneBridge — Android → USB webcam/mic for Linux · nova — OpenCode-based desktop agent · ApeX-Ai-Cli — Groq-powered CLI assistant · Sentinel — Discord security & management bot
-
----
-
-## Flagship Builds
-
-Product ecosystems shipped end-to-end — some private, all real:
-
-| Project | What it is | Stack | Live |
-|---|---|---|---|
-| **Apex GPT** | Full-stack AI assistant SaaS — SSE token streaming, 128k context, 30+ utility tools, scheduled agents, deep research → PDF, admin dashboard | React 19 · Express 5 · PostgreSQL/Drizzle · Groq | [apex-aigpt.vercel.app](https://apex-aigpt.vercel.app/) |
-| **ResQ** | Disaster-response platform — anonymous GPS + photo reports, AI urgency triage, volunteer dispatch, live canvas map | Next.js 16 · Supabase · Groq | [resq-ai-peach.vercel.app](https://resq-ai-peach.vercel.app) |
-| **Mimi** | Discord music-bot ecosystem — 500-file production bot (music, moderation, anti-nuke, tickets) + website + support desk + Lavalink node monitor | discord.js v14 · Lavalink · Next.js | [node.mimibot.app](https://node.mimibot.app) · [support.mimibot.app](https://support.mimibot.app) |
-| **ApeX Development** | Agency site + client CRM — enquiries, tickets, project tracking, email pipeline, admin panel | Next.js 15 · MongoDB | [apexdev.vercel.app](https://apexdev.vercel.app) |
-| **Vyrix** | Privacy-first product family — file-storage SaaS with developer REST API, share links and a @vyrix.xyz mail client | Next.js 16 · MongoDB · PostgreSQL · Cloudflare R2 | private · vyrix.xyz |
-| **Vyrixe** | E-commerce build — Stripe hosted checkout with webhook-driven orders over a schema + seed data layer, Clerk auth | Stripe · Supabase · Clerk | private build |
-
----
-
-## Tech Stack
-
-<div align="center">
-
-### Languages
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
-![Shell](https://img.shields.io/badge/Shell-121011?style=for-the-badge&logo=gnubash&logoColor=white)
-![HTML/CSS](https://img.shields.io/badge/HTML%2FCSS-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-
-### Frontend & Runtime
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Electron](https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)
-![Discord.js](https://img.shields.io/badge/Discord.js-5865F2?style=for-the-badge&logo=discorddotjs&logoColor=white)
-
-### Data & Cloud
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Drizzle ORM](https://img.shields.io/badge/Drizzle%20ORM-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black)
-![Cloudflare R2](https://img.shields.io/badge/Cloudflare%20R2-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
-
-### AI & Infra
-![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logo=groq&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Arch Linux](https://img.shields.io/badge/Arch%20Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white)
+<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alivelyyy&layout=compact&hide_border=true&bg_color=0d1117&title_color=00ff99&text_color=c9d1d9" />
 
 </div>
 
 ---
 
-## GitHub Stats
+## Find me
 
-<div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=alivelyyy&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img width="49%" src="https://streak-stats.demolab.com/?user=alivelyyy&theme=tokyonight&hide_border=true" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alivelyyy&layout=compact&theme=tokyonight&hide_border=true" />
-</div>
-
----
-
-## Connect
+- **Website:** https://ofcalive.com
+- **ApeX Development:** https://apex-dev.org
+- **GitHub Organization:** https://github.com/ApeX-Devss
+- **Email:** alive@apex-dev.org
+- **Instagram:** https://instagram.com/crudealive
+- **Discord:** https://discord.gg/X9h5agUHRt
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-ofcalive.com-00ff99?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ofcalive.com)
-[![Agency](https://img.shields.io/badge/Agency-apex--dev.org-8b5cf6?style=for-the-badge&logo=vercel&logoColor=white)](https://apex-dev.org)
-[![Organization](https://img.shields.io/badge/Org-@ApeX--Devss-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ApeX-Devss)
-[![Email](https://img.shields.io/badge/Email-alive@apex--dev.org-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alive@apex-dev.org)
-[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/X9h5agUHRt)
-[![Instagram](https://img.shields.io/badge/Instagram-crudealive-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/crudealive)
+<img src="https://komarev.com/ghpvc/?username=Alivelyyy&style=flat-square&color=00ff99&label=PROFILE+VIEWS" />
+
+<br/>
+
+*Building, breaking, fixing, and building again.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff99,100:0d1117&height=100&section=footer" width="100%" />
 
 </div>
-
----
-
-<div align="center">
-
-### ⚡ "I don't build projects. I build systems that ship."
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff99,100:0d1117&height=100&section=footer" />
-
-</div>
-
----
