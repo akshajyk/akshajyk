@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 760px)" srcset="assets/masthead-mobile.svg">
-    <img src="assets/masthead.svg" alt="Akshaj Tyagi — developer in India building web applications, desktop software, and Linux tools.">
+    <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/akshajyk/akshajyk/main/assets/masthead-mobile.svg">
+    <img src="https://raw.githubusercontent.com/akshajyk/akshajyk/main/assets/masthead.svg" alt="Akshaj Tyagi — developer in India building web applications, desktop software, and Linux tools.">
   </picture>
 </p>
 
